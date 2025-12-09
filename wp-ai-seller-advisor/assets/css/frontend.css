@@ -1,0 +1,187 @@
+/* Frontend styles for AI Seller Advisor Chat Widget */
+
+#wp-ai-seller-advisor-chat-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+#wp-ai-seller-advisor-chat-widget {
+    width: 350px;
+    height: 500px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+#wp-ai-seller-advisor-chat-widget.open {
+    display: flex;
+}
+
+#wp-ai-seller-advisor-chat-header {
+    background: #0073aa;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#wp-ai-seller-advisor-chat-messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message {
+    max-width: 80%;
+    padding: 10px 15px;
+    border-radius: 18px;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.message.user {
+    align-self: flex-end;
+    background-color: #0073aa;
+    color: white;
+    border-bottom-right-radius: 5px;
+}
+
+.message.ai {
+    align-self: flex-start;
+    background-color: #f1f0f0;
+    color: #333;
+    border-bottom-left-radius: 5px;
+}
+
+#wp-ai-seller-advisor-chat-input-container {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #eee;
+    background: white;
+}
+
+#wp-ai-seller-advisor-user-input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    outline: none;
+}
+
+#wp-ai-seller-advisor-user-input:focus {
+    border-color: #0073aa;
+}
+
+#wp-ai-seller-advisor-send-btn {
+    margin-left: 10px;
+    padding: 12px 20px;
+    background: #0073aa;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#wp-ai-seller-advisor-send-btn:hover {
+    background: #005a87;
+}
+
+#wp-ai-seller-advisor-toggle-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background: #0073aa;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    z-index: 9999;
+}
+
+#wp-ai-seller-advisor-toggle-btn.hidden {
+    display: none;
+}
+
+/* Embedded chat styles */
+.wp-ai-seller-advisor-embedded-chat {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.chat-input-container {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #eee;
+    background: white;
+}
+
+.chat-input-container input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    outline: none;
+}
+
+.chat-input-container input:focus {
+    border-color: #0073aa;
+}
+
+.chat-input-container button {
+    margin-left: 10px;
+    padding: 12px 20px;
+    background: #0073aa;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.chat-input-container button:hover {
+    background: #005a87;
+}
+
+/* Responsive styles */
+@media (max-width: 600px) {
+    #wp-ai-seller-advisor-chat-widget {
+        width: 100%;
+        height: 100%;
+        bottom: 0;
+        right: 0;
+        border-radius: 0;
+    }
+    
+    #wp-ai-seller-advisor-toggle-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+}
